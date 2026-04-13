@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Comments Page</title>
+        <link rel="stylesheet" href="websystems.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Minh Thu Nguyen">
+    </head>
+    <body>
+        <div class="container">
+            <div class = "header">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="past.html">My Past</a></li>
+                    <li><a href="future.html">My Future</a></li>
+                    <li><a class="active" href="comments.html">Comments</a></li>
+                </ul>
+            </div>
+            <div class="comments_content">
+                <div class="part1">
+                    <h1>Overall Structure</h1>
+                    <p>This website is divided into four main sections that together tell my personal story</p>
+                    <table>
+                        <thead>
+                            <tr class = "bold">
+                                <th>Filename</th>
+                                <th>Title</th>
+                                <th>Filetype</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>index.html</td>
+                                <td>Home Page</td>
+                                <td>HTML File</td>
+                                <td>Introduction page with clean grid layout, guiding visitors through my story.</td>
+                            </tr>
+                            <tr>
+                                <td>past.html</td>
+                                <td>Past Page</td>
+                                <td>HTML File</td>
+                                <td>Vertically divided sections for easy navigation while keeping consistent design.</td>
+                            </tr>
+                            <tr>
+                                <td>future.html</td>
+                                <td>Future Page</td>
+                                <td>HTML File</td>
+                                <td>Organized grid layout to present future plans and ideas.</td>
+                            </tr>
+                            <tr>
+                                <td>comments.html</td>
+                                <td>Comments Page</td>
+                                <td>HTML File</td>
+                                <td>Explains the design choices, structure, and technologies used in this website.</td>
+                            </tr>
+                            <tr>
+                                <td>websystems.css</td>
+                                <td>N/A</td>
+                                <td>CSS File</td>
+                                <td>Single stylesheet that controls style, layout, and consistency across all pages.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="part2">
+                    <h1>Internall structure</h1>
+                    <h2>Webpage Structure</h2>
+                    <p>This grid-based structure ensures consistent layout control while allowing each page to have its own distinct content styling.</p>
+                    <p><span class= "bold">.container:</span> The root grid container that controls the entire page layout using display: grid.</p>
+                    <p><span class= "bold">.header:</span> A grid area within the container dedicated to the navigation bar and header section.</p>
+                    <p><span class= "bold">content:</span> The main content area, also a grid component of .container. Each page uses a specific class for unique styling:
+                        <ul>
+                            <li>.home_content</li>
+                            <li>.past_content</li>
+                            <li>.future_content</li>
+                            <li>.comments_content</li>
+                        </ul>    
+                    </p>
+                    <p><span class= "bold">footer: </span>The footer section styled as another grid area within the .container.</p>
+                    <div class ="container_box"> &lt;.container&gt;
+                        <div class="header_box">&lt;.header&gt;</div>
+                        <div class="content_box"> &lt;content&gt;
+                            <ul>
+                                <li>.home_content</li>
+                                <li>.past_content</li>
+                                <li>.future_content</li>
+                                <li>.comments_content</li>
+                            </ul>
+                        </div>
+                        <div class="footer_box"> &lt;.footer&gt;</div>
+                    </div>
+                    <h2>Core Design Principles</h2>
+                    <p><span class="bold"> Typography:</span> The elegant serif font <span class="highlight"> Cormorant Garamond</span> is implemented using <span class="highlight">@font-face</span> to create a refined and timeless reading experience.</p>
+                    <p><span class="bold">CSS Custom Properties:</span> Variables defined in <span class="highlight">:root</span> manage background colors, text colors, and accents, ensuring design consistency and easy maintenance.</p>
+                    <p><span class="bold">Flexible Layout System:</span> Extensive use of CSS <span class="highlight">display: grid</span> and <span class="highlight">display: flex</span> delivers a clean, adaptable, and user-friendly layout.</p>
+                    <p><span class="bold">Diverse Page Layouts:</span> Each page features unique sections with varied designs and layouts, providing visual interest while keeping the overall experience cohesive.</p>
+                    <p><span class="bold">Relative Units for Responsiveness:</span> The <span class="highlight">em</span> unit is used as the primary measurement to maintain proper proportions and ensure excellent scalability across different screen sizes.</p>
+                    </h2>
+                    <h2>CSS Configurations</h2>
+                    <div class="diagram-wrapper">
+              
+                        <div class="diagram-row">
+                            <div class="diagram-label"><span class="bold">Class Selectors:</span>
+                                <ul>
+                                    <li>.container</li>
+                                    <li>.header</li>
+                                    <li>.footer</li>
+                                    <li>...</li>
+                                </ul>
+                            </div>
+                            <div class="diagram-desc">
+                                Heavily used to define the overall page layout and style large structural sections.
+                            </div>
+                        </div>
+                        <div class="diagram-row">
+                            <div class="diagram-label"><span class="bold"> ID selectors</span>
+                                <ul>
+                                    <li>#indent_text</li>
+                                    <li>#indent_text2</li>
+                                </ul>
+                            </div>
+                            <div class="diagram-desc">
+                                Applied sparingly for unique elements that fall outside the main layout, mainly for special aesthetic treatments.xt
+                            </div>
+                        </div>
+                        <div class="diagram-row">
+                            <div class="diagram-label"><span class="bold">Combined Class and Element Selectors</span>
+                                <ul>
+                                    <li>.header li</li>
+                                    <li>.activities h1</li>
+                                    <li>...</li>
+                                </ul>
+                            </div>
+                            <div class="diagram-desc">
+                                Allow precise targeting of specific elements within a container. This approach provides greater flexibility and more efficient styling without overusing IDs.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="part3">
+                    <h1>Aesthetic</h1>
+                    <h2>Color Scheme</h2>
+                    <p><span class= "bold">Bone (#D8CFBC): </span>Main background color for the entire webpage, creating a soft and neutral foundation.</p>
+                    <p><span class= "bold">Olive Drab (#565449):</span> Primary color for the content area. It gives a modern, grounded look and clearly separates the content from the header and footer.</p>
+                    <p><span class= "bold">Floral White (#FFFBF4):</span> Primary text color used for the main content, providing warm and comfortable readability.</p>
+                    <p><span class= "bold">Smoky Black (#11120D):</span> Used as the text color for the header and footer, offering strong contrast and a sophisticated, elegant touch.</p>
+                    <div class="color">
+                        <p class = "bone">Bone</p>
+                        <p class = "olive">Olive Drab</p>
+                        <p class = "white">Floral White</p>
+                        <p class = "black">Smoky Black</p>
+                    </div>
+                    <h2>Font</h2>
+                    <p>Cormorant Garamond is the primary font used throughout the website.
+                        This choice gives the site a sophisticated, classic look while maintaining excellent readability for both headings and body text.</p>
+                    <h2>Interactivity</h2>
+                    <p><span class="bold">Hover:</span> Several elements on the page feature smooth hover animations that gently enlarge (scale) or move slightly. This approach improves interactivity while keeping the overall design elegant and user-friendly</p>
+                    <p><span class="bold">Hyperlinks for Navigation:</span> All navigation links and internal hyperlinks are fully functional. When clicked, they smoothly change the page or section, allowing users to easily move between Home, Past, Future, Comments, and other pages.</p>
+                </div>
+                <div class="part4">
+                    <h1>Accessilibity</h1>
+                    <p><h3 span class= "bold">Descriptive Image Alt Texts:</h3> Every image includes meaningful <span class="highlight"> alt</span> attributes to deliver the correct content and context when images fail to load or when users rely on screen readers.</p>
+                    <p><h3 span class= "bold">Relative Font Sizes:</h3> Headings (<span class="highlight">h1</span>, <span class="highlight">h2</span>, <span class="highlight">h3</span>) and paragraphs (<span class="highlight">p</span>) allows text to scale properly based on user preferences and browser settings.</p>
+                    <p><h3 span class= "bold">Semantic HTML with Table Fallback:</h3> Proper use of semantic HTML elements, including the <span class="highlight">&lt;table&gt;</span> tag where appropriate, ensures that important tabular information maintains its logical structure even if the CSS stylesheet is disabled.</p>
+                    <p><h3 span class= "bold">Responsive Viewport Meta Tag:</h3> The <span class="highlight">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span> tag is implemented to make the webpage automatically resize and remain readable across all devices and screen sizes.</p>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="footer-top">
+                    <div class="footer-desc">
+                        <h2>Contacts</h2>
+                        <p>Email: minhthu.nguyen@student.uts.edu.au</p>
+                        <p>Phone: 00000000</p>
+                    </div>
+                    <div class="footer-nav">
+                        <ul>
+                            <li><a class = "active" href="index.html">Home</a></li>
+                            <li><a href="past.html">My Past</a></li>
+                            <li><a href="future.html">My Future</a></li>
+                            <li><a href="comments.html">Comments</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="footer-divider">
+                <div class="footer-bottom">
+                    <p>@2026 Minh Thu Nguyen</p>
+                </div>
+            </div>  
+        </div>
+    </body>
+</html>
